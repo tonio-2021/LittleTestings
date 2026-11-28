@@ -375,3 +375,10 @@ two-dimensional quadratic. Each update picks the best step along the
 negative gradient. The script prints the objective values alongside a run
 with a fixed step of `0.1`. See the [short note](optimization/exact_line_search/README.md)
 for the formula and run command.
+
+## Pairing random draws
+
+This Monte Carlo experiment pairs each uniform draw with its reflection
+`1 - u`. It estimates two integrals and checks how much the estimates vary
+across repeated trials at the same function-evaluation budget.
+See the [short note](monte_carlo/antithetic_variates/README.md) for the example.
