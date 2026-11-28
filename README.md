@@ -367,3 +367,11 @@ python3 -m unittest optimization.maximum_lateness.test_scheduling
 
 There is a [short note](optimization/maximum_lateness/README.md) beside the
 implementation.
+
+## Picking a step with exact line search
+
+This follows the fixed-step gradient descent example with a small
+two-dimensional quadratic. Each update picks the best step along the
+negative gradient. The script prints the objective values alongside a run
+with a fixed step of `0.1`. See the [short note](optimization/exact_line_search/README.md)
+for the formula and run command.
